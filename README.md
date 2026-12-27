@@ -84,7 +84,7 @@ const developer = {
 </a>
 <br/>
 <a href="https://github.com/DinuKurniawan/Pulih">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DinuKurniawan&repo=Pulih&theme=tokyonight&hide_border=true" alt="Pulih" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=DinuKurniawan&repo=Pulih&theme=tokyonight&hide_border=true" alt="Pulih" />
 </a>
 
 </div>
