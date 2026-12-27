@@ -82,8 +82,6 @@ const developer = {
 <a href="https://github.com/DinuKurniawan/kontraktor-jaya-abadi">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=DinuKurniawan&repo=kontraktor-jaya-abadi&theme=tokyonight&hide_border=true" alt="Kontraktor Jaya Abadi" />
 </a>
-
-<a href="https://github.com/DinuKurniawan/Pulih.">
 </a>
 
 </div>
