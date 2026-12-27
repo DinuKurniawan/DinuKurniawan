@@ -57,8 +57,8 @@ const developer = {
 <div align="center">
 
 <a href="https://github.com/DinuKurniawan">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=DinuKurniawan&show_icons=true&theme=tokyonight&count_private=false&hide_border=true" alt="Dinu's GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DinuKurniawan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170em" src="https://github-stats-extended.vercel.app/api?username=DinuKurniawan&show_icons=true&theme=tokyonight&count_private=false&hide_border=true" alt="Dinu's GitHub Stats" />
+  <img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DinuKurniawan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </a>
 
 </div>
